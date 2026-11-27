@@ -1,0 +1,508 @@
+{
+  "baseline": {
+    "rows": 1800,
+    "columns": 34,
+    "ad_spend": 11108749,
+    "revenue": 54183331,
+    "roas": 4.88,
+    "conversions": 326812,
+    "profitable_pct": 92.4,
+    "profitable_campaigns": 1664,
+    "unprofitable_campaigns": 136,
+    "date_min": "2024-01-01",
+    "date_max": "2024-12-30",
+    "platforms": 3,
+    "campaign_types": 4,
+    "industries": 5,
+    "countries": 7,
+    "missing_values": 0,
+    "duplicates": 0
+  },
+  "platform": {
+    "Google Ads": {
+      "spend": 6349268,
+      "spend_share": 57.2,
+      "revenue": 22033744,
+      "roas": 4.11,
+      "cpa": 64.06,
+      "conversions": 131098
+    },
+    "TikTok Ads": {
+      "spend": 2653418,
+      "spend_share": 23.9,
+      "revenue": 20223540,
+      "roas": 9.54,
+      "cpa": 29.2,
+      "conversions": 122452
+    },
+    "Meta Ads": {
+      "spend": 2106061,
+      "spend_share": 19.0,
+      "revenue": 11926045,
+      "roas": 6.92,
+      "cpa": 39.1,
+      "conversions": 73262
+    }
+  },
+  "campaign_type": {
+    "Search": 7.0,
+    "Display": 6.45,
+    "Video": 6.34,
+    "Shopping": 5.98
+  },
+  "industry": {
+    "EdTech": 6.83,
+    "SaaS": 6.65,
+    "Healthcare": 6.59,
+    "E-commerce": 6.13,
+    "Fintech": 6.03
+  },
+  "country": {
+    "UAE": 6.96,
+    "Germany": 6.71,
+    "Australia": 6.67,
+    "India": 6.65,
+    "Canada": 6.26,
+    "UK": 6.14,
+    "USA": 5.81
+  },
+  "monthly": [
+    {
+      "month": "Jan",
+      "spend": 901735,
+      "revenue": 4691994,
+      "roas": 5.2
+    },
+    {
+      "month": "Feb",
+      "spend": 988588,
+      "revenue": 4749203,
+      "roas": 4.8
+    },
+    {
+      "month": "Mar",
+      "spend": 837915,
+      "revenue": 4407519,
+      "roas": 5.26
+    },
+    {
+      "month": "Apr",
+      "spend": 1032895,
+      "revenue": 5143463,
+      "roas": 4.98
+    },
+    {
+      "month": "May",
+      "spend": 904564,
+      "revenue": 3768913,
+      "roas": 4.17
+    },
+    {
+      "month": "Jun",
+      "spend": 966952,
+      "revenue": 4362176,
+      "roas": 4.51
+    },
+    {
+      "month": "Jul",
+      "spend": 797918,
+      "revenue": 3695093,
+      "roas": 4.63
+    },
+    {
+      "month": "Aug",
+      "spend": 819622,
+      "revenue": 4301659,
+      "roas": 5.25
+    },
+    {
+      "month": "Sep",
+      "spend": 1010523,
+      "revenue": 4749430,
+      "roas": 4.7
+    },
+    {
+      "month": "Oct",
+      "spend": 868099,
+      "revenue": 4670520,
+      "roas": 5.38
+    },
+    {
+      "month": "Nov",
+      "spend": 882564,
+      "revenue": 4484002,
+      "roas": 5.08
+    },
+    {
+      "month": "Dec",
+      "spend": 1097369,
+      "revenue": 5159353,
+      "roas": 4.7
+    }
+  ],
+  "diminishing_returns": [
+    {
+      "quintile": "Q1",
+      "campaigns": 360,
+      "spend": 318749,
+      "revenue": 2854973,
+      "blend_roas": 8.96
+    },
+    {
+      "quintile": "Q2",
+      "campaigns": 360,
+      "spend": 868908,
+      "revenue": 6597968,
+      "blend_roas": 7.59
+    },
+    {
+      "quintile": "Q3",
+      "campaigns": 360,
+      "spend": 1580066,
+      "revenue": 10876898,
+      "blend_roas": 6.88
+    },
+    {
+      "quintile": "Q4",
+      "campaigns": 360,
+      "spend": 2690662,
+      "revenue": 13183750,
+      "blend_roas": 4.9
+    },
+    {
+      "quintile": "Q5",
+      "campaigns": 360,
+      "spend": 5650362,
+      "revenue": 20669739,
+      "blend_roas": 3.66
+    }
+  ],
+  "unprofitable": {
+    "total_campaigns": 136,
+    "pct_of_campaigns": 7.6,
+    "gross_loss": -416602,
+    "by_platform": {
+      "Google Ads": {
+        "campaigns": 93,
+        "gross_loss": -351791,
+        "loss_share_pct": 84.5
+      },
+      "Meta Ads": {
+        "campaigns": 33,
+        "gross_loss": -46814,
+        "loss_share_pct": 11.2
+      },
+      "TikTok Ads": {
+        "campaigns": 10,
+        "gross_loss": -17996,
+        "loss_share_pct": 4.3
+      }
+    },
+    "by_industry": {
+      "Healthcare": {
+        "campaigns": 35,
+        "gross_loss": -128268
+      },
+      "EdTech": {
+        "campaigns": 27,
+        "gross_loss": -86269
+      },
+      "SaaS": {
+        "campaigns": 25,
+        "gross_loss": -82580
+      },
+      "Fintech": {
+        "campaigns": 29,
+        "gross_loss": -65932
+      },
+      "E-commerce": {
+        "campaigns": 20,
+        "gross_loss": -53551
+      }
+    },
+    "by_country": {
+      "Canada": {
+        "campaigns": 26,
+        "gross_loss": -107905
+      },
+      "UK": {
+        "campaigns": 23,
+        "gross_loss": -77277
+      },
+      "USA": {
+        "campaigns": 17,
+        "gross_loss": -60813
+      },
+      "Germany": {
+        "campaigns": 15,
+        "gross_loss": -54649
+      },
+      "UAE": {
+        "campaigns": 20,
+        "gross_loss": -52581
+      },
+      "Australia": {
+        "campaigns": 16,
+        "gross_loss": -39091
+      },
+      "India": {
+        "campaigns": 19,
+        "gross_loss": -24282
+      }
+    },
+    "by_campaign_type": {
+      "Shopping": {
+        "campaigns": 37,
+        "gross_loss": -130173
+      },
+      "Video": {
+        "campaigns": 40,
+        "gross_loss": -110308
+      },
+      "Search": {
+        "campaigns": 28,
+        "gross_loss": -99630
+      },
+      "Display": {
+        "campaigns": 31,
+        "gross_loss": -76489
+      }
+    },
+    "worst_industry": {
+      "industry": "Healthcare",
+      "campaigns": 35,
+      "gross_loss": -128268
+    },
+    "worst_country": {
+      "country": "Canada",
+      "campaigns": 26,
+      "gross_loss": -107905
+    }
+  },
+  "worst_campaigns": [
+    {
+      "rank": 1,
+      "date": "2024-11-29",
+      "platform": "Google Ads",
+      "campaign_type": "Search",
+      "industry": "Healthcare",
+      "country": "UK",
+      "ad_spend": 38184.01,
+      "revenue": 7355.91,
+      "gross_loss": -30828.1,
+      "roas": 0.19,
+      "cpa": 312.98
+    },
+    {
+      "rank": 2,
+      "date": "2024-12-30",
+      "platform": "Google Ads",
+      "campaign_type": "Shopping",
+      "industry": "Healthcare",
+      "country": "Canada",
+      "ad_spend": 27943.91,
+      "revenue": 4146.07,
+      "gross_loss": -23797.84,
+      "roas": 0.15,
+      "cpa": 285.14
+    },
+    {
+      "rank": 3,
+      "date": "2024-07-21",
+      "platform": "Google Ads",
+      "campaign_type": "Video",
+      "industry": "SaaS",
+      "country": "Canada",
+      "ad_spend": 31017.48,
+      "revenue": 10260.33,
+      "gross_loss": -20757.15,
+      "roas": 0.33,
+      "cpa": 96.63
+    },
+    {
+      "rank": 4,
+      "date": "2024-11-17",
+      "platform": "Google Ads",
+      "campaign_type": "Search",
+      "industry": "EdTech",
+      "country": "UK",
+      "ad_spend": 18333.76,
+      "revenue": 2427.15,
+      "gross_loss": -15906.61,
+      "roas": 0.13,
+      "cpa": 238.1
+    },
+    {
+      "rank": 5,
+      "date": "2024-05-05",
+      "platform": "Google Ads",
+      "campaign_type": "Video",
+      "industry": "SaaS",
+      "country": "USA",
+      "ad_spend": 20673.59,
+      "revenue": 5416.71,
+      "gross_loss": -15256.88,
+      "roas": 0.26,
+      "cpa": 131.68
+    },
+    {
+      "rank": 6,
+      "date": "2024-10-28",
+      "platform": "Google Ads",
+      "campaign_type": "Shopping",
+      "industry": "E-commerce",
+      "country": "Germany",
+      "ad_spend": 17778.42,
+      "revenue": 5144.22,
+      "gross_loss": -12634.2,
+      "roas": 0.29,
+      "cpa": 115.44
+    },
+    {
+      "rank": 7,
+      "date": "2024-09-07",
+      "platform": "Google Ads",
+      "campaign_type": "Shopping",
+      "industry": "EdTech",
+      "country": "USA",
+      "ad_spend": 15775.77,
+      "revenue": 4547.95,
+      "gross_loss": -11227.82,
+      "roas": 0.29,
+      "cpa": 160.98
+    },
+    {
+      "rank": 8,
+      "date": "2024-06-18",
+      "platform": "Google Ads",
+      "campaign_type": "Search",
+      "industry": "Healthcare",
+      "country": "UAE",
+      "ad_spend": 13480.04,
+      "revenue": 2434.91,
+      "gross_loss": -11045.13,
+      "roas": 0.18,
+      "cpa": 184.66
+    },
+    {
+      "rank": 9,
+      "date": "2024-02-29",
+      "platform": "Google Ads",
+      "campaign_type": "Shopping",
+      "industry": "Fintech",
+      "country": "Germany",
+      "ad_spend": 20309.52,
+      "revenue": 10777.69,
+      "gross_loss": -9531.83,
+      "roas": 0.53,
+      "cpa": 105.23
+    },
+    {
+      "rank": 10,
+      "date": "2024-05-25",
+      "platform": "Google Ads",
+      "campaign_type": "Display",
+      "industry": "Fintech",
+      "country": "Germany",
+      "ad_spend": 17741.27,
+      "revenue": 8852.61,
+      "gross_loss": -8888.66,
+      "roas": 0.5,
+      "cpa": 213.75
+    }
+  ],
+  "outliers": {
+    "total_rows": 440,
+    "method": "IQR (1.5x IQR rule, flagged during cleaning)",
+    "by_column": {
+      "impressions": 0,
+      "clicks": 42,
+      "CTR": 12,
+      "CPC": 7,
+      "ad_spend": 90,
+      "conversions": 85,
+      "CPA": 140,
+      "revenue": 127,
+      "ROAS": 123
+    }
+  },
+  "univariate": {
+    "ad_spend": {
+      "mean": 6171.53,
+      "median": 4393.86,
+      "std": 5777.0,
+      "min": 58.0,
+      "max": 38453.32,
+      "skew": 1.67,
+      "kurtosis": 3.23
+    },
+    "revenue": {
+      "mean": 30101.85,
+      "median": 18362.96,
+      "std": 34560.03,
+      "min": 142.69,
+      "max": 295028.26,
+      "skew": 2.47,
+      "kurtosis": 8.67
+    },
+    "ROAS": {
+      "mean": 6.45,
+      "median": 4.3,
+      "std": 6.59,
+      "min": 0.13,
+      "max": 49.0,
+      "skew": 2.39,
+      "kurtosis": 7.37
+    },
+    "CTR_Pct": {
+      "mean": 3.84,
+      "median": 3.56,
+      "std": 1.71,
+      "min": 0.89,
+      "max": 9.56,
+      "skew": 0.63,
+      "kurtosis": -0.08
+    },
+    "CPC": {
+      "mean": 1.57,
+      "median": 1.46,
+      "std": 0.8,
+      "min": 0.28,
+      "max": 3.95,
+      "skew": 0.64,
+      "kurtosis": -0.26
+    },
+    "CPA": {
+      "mean": 46.61,
+      "median": 33.38,
+      "std": 41.19,
+      "min": 4.8,
+      "max": 335.86,
+      "skew": 2.28,
+      "kurtosis": 7.05
+    }
+  },
+  "correlation": {
+    "pearson_spend_revenue": 0.48,
+    "spearman_spend_revenue": 0.61,
+    "pearson_log_spend_log_revenue": 0.66
+  },
+  "insights": [
+    "Budget-efficiency inversion: Google Ads absorbs 57.2% of spend but delivers the lowest ROAS (4.11x) and the highest CPA ($64.06); TikTok Ads takes only 23.9% of spend yet returns 9.54x ROAS at $29.2 CPA.",
+    "TikTok Ads is 2.3x more ROAS-efficient than Google Ads (9.54x vs 4.11x) and delivers 122,452 conversions - 93% of Google's volume - on just 42% of its budget.",
+    "Meta Ads is the middle performer: 19.0% of spend, 6.92x ROAS, $39.1 CPA and 73,262 conversions.",
+    "Search campaigns lead all types at 7.0x ROAS; Shopping lags at 5.98x despite holding roughly a quarter of all spend.",
+    "EdTech (6.83x) and SaaS (6.65x) are the top industries; Fintech trails at 6.03x ROAS.",
+    "Country leaders: UAE (6.96x), Germany (6.71x) and Australia (6.67x); USA is weakest at 5.81x with the highest median CPA ($36.31).",
+    "Diminishing returns are clear: blend ROAS falls from 8.96x in the lowest-spend quintile to 3.66x in the highest - a 59% drop as spend scales.",
+    "136 campaigns (7.6%) are unprofitable with a combined gross loss of $416,602; Google Ads accounts for 93 of them (84.5% of total loss).",
+    "Healthcare is the worst industry for losses (-$128,268 across 35 campaigns) and Canada the worst country (-$107,905 across 26 campaigns).",
+    "The 10 worst campaigns are all Google Ads with ROAS < 0.53x and CPA > $96, concentrated in Healthcare/EdTech/Fintech across UK/Canada/Germany - targeted fixes there recover the most loss (top-10 alone: -$159,874)."
+  ],
+  "key_findings": [
+    "Budget misallocation is the core problem: 57.2% of spend sits on Google Ads (4.11x ROAS, $64.06 CPA) while TikTok Ads (9.54x, $29.2) gets only 23.9% - re-weighting toward high-ROAS channels is the biggest lever.",
+    "Diminishing returns are severe: blend ROAS drops from 8.96x to 3.66x across spend quintiles, so capping per-campaign spend and redistributing to smaller campaigns raises portfolio ROAS without new budget.",
+    "Losses are concentrated and fixable: 7.6% of campaigns lose $416,602, 84.5% of it on Google Ads; the 10 worst (all Google, ROAS < 0.53x, CPA > $96) plus Healthcare/Canada exposure should be paused or restructured first."
+  ],
+  "source": "nudratabbas/global-ads-performance-google-meta-tiktok (Kaggle, CC0)"
+}

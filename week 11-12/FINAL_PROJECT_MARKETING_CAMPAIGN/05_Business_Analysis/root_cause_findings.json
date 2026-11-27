@@ -1,0 +1,443 @@
+{
+  "baseline": {
+    "rows": 1800,
+    "columns": 34,
+    "ad_spend": 11108749,
+    "revenue": 54183331,
+    "roas": 4.88,
+    "conversions": 326812,
+    "profitable_pct": 92.4,
+    "profitable_campaigns": 1664,
+    "unprofitable_campaigns": 136,
+    "date_min": "2024-01-01",
+    "date_max": "2024-12-30",
+    "platforms": 3,
+    "campaign_types": 4,
+    "industries": 5,
+    "countries": 7,
+    "missing_values": 0,
+    "duplicates": 0
+  },
+  "root_cause": {
+    "platform_efficiency": {
+      "Google Ads": {
+        "spend": 6349268,
+        "spend_share_pct": 57.2,
+        "revenue": 22033744,
+        "roas": 4.11,
+        "cpa": 64.06,
+        "conversions": 131098,
+        "roas_gap_vs_tiktok": 5.43,
+        "cpa_premium_vs_tiktok": 34.86,
+        "tiktok_efficiency_multiple": 2.32,
+        "unprofitable_campaigns": 93,
+        "gross_loss": -351791
+      },
+      "TikTok Ads": {
+        "spend": 2653418,
+        "spend_share_pct": 23.9,
+        "revenue": 20223540,
+        "roas": 9.54,
+        "cpa": 29.2,
+        "conversions": 122452,
+        "roas_gap_vs_tiktok": 0.0,
+        "cpa_premium_vs_tiktok": 0.0,
+        "tiktok_efficiency_multiple": 1.0,
+        "unprofitable_campaigns": 10,
+        "gross_loss": -17997
+      },
+      "Meta Ads": {
+        "spend": 2106061,
+        "spend_share_pct": 19.0,
+        "revenue": 11926045,
+        "roas": 6.92,
+        "cpa": 39.1,
+        "conversions": 73262,
+        "roas_gap_vs_tiktok": 2.62,
+        "cpa_premium_vs_tiktok": 9.9,
+        "tiktok_efficiency_multiple": 1.38,
+        "unprofitable_campaigns": 33,
+        "gross_loss": -46814
+      },
+      "_benchmark": {
+        "platform": "TikTok Ads",
+        "roas": 9.54,
+        "cpa": 29.2
+      },
+      "_root_cause": "Budget share is inverted against return: Google Ads holds 57.2% of spend at 4.11x ROAS / $64.06 CPA while TikTok Ads holds 23.9% at 9.54x / $29.2."
+    },
+    "campaign_type_efficiency": {
+      "Search": {
+        "roas": 7.0,
+        "spend": 2868006,
+        "spend_share_pct": 25.8,
+        "unprofitable_campaigns": 28,
+        "gross_loss": -99630,
+        "opportunity_loss_at_best_roas": 0
+      },
+      "Display": {
+        "roas": 6.45,
+        "spend": 2644735,
+        "spend_share_pct": 23.8,
+        "unprofitable_campaigns": 31,
+        "gross_loss": -76489,
+        "opportunity_loss_at_best_roas": 1454604
+      },
+      "Video": {
+        "roas": 6.34,
+        "spend": 2796458,
+        "spend_share_pct": 25.2,
+        "unprofitable_campaigns": 40,
+        "gross_loss": -110308,
+        "opportunity_loss_at_best_roas": 1845662
+      },
+      "Shopping": {
+        "roas": 5.98,
+        "spend": 2799548,
+        "spend_share_pct": 25.2,
+        "unprofitable_campaigns": 37,
+        "gross_loss": -130173,
+        "opportunity_loss_at_best_roas": 2855538
+      },
+      "_best_roas": 7.0,
+      "_root_cause": "Shopping holds 25.2% of spend at the lowest ROAS (5.98x) and books -$130,173 of loss; Search still leads at 7.0x."
+    },
+    "industry_loss_breakdown": {
+      "EdTech": {
+        "roas": 6.83,
+        "unprofitable_campaigns": 27,
+        "gross_loss": -86269,
+        "loss_share_pct": 20.7
+      },
+      "SaaS": {
+        "roas": 6.65,
+        "unprofitable_campaigns": 25,
+        "gross_loss": -82580,
+        "loss_share_pct": 19.8
+      },
+      "Healthcare": {
+        "roas": 6.59,
+        "unprofitable_campaigns": 35,
+        "gross_loss": -128268,
+        "loss_share_pct": 30.8
+      },
+      "E-commerce": {
+        "roas": 6.13,
+        "unprofitable_campaigns": 20,
+        "gross_loss": -53551,
+        "loss_share_pct": 12.9
+      },
+      "Fintech": {
+        "roas": 6.03,
+        "unprofitable_campaigns": 29,
+        "gross_loss": -65932,
+        "loss_share_pct": 15.8
+      },
+      "_worst": {
+        "industry": "Healthcare",
+        "campaigns": 35,
+        "gross_loss": -128268
+      },
+      "_root_cause": "Healthcare is the loss epicentre: 35 unprofitable campaigns, -$128,268 (30.8% of total gross loss)."
+    },
+    "country_loss_breakdown": {
+      "UAE": {
+        "roas": 6.96,
+        "unprofitable_campaigns": 20,
+        "gross_loss": -52581,
+        "loss_share_pct": 12.6
+      },
+      "Germany": {
+        "roas": 6.71,
+        "unprofitable_campaigns": 15,
+        "gross_loss": -54649,
+        "loss_share_pct": 13.1
+      },
+      "Australia": {
+        "roas": 6.67,
+        "unprofitable_campaigns": 16,
+        "gross_loss": -39091,
+        "loss_share_pct": 9.4
+      },
+      "India": {
+        "roas": 6.65,
+        "unprofitable_campaigns": 19,
+        "gross_loss": -24282,
+        "loss_share_pct": 5.8
+      },
+      "Canada": {
+        "roas": 6.26,
+        "unprofitable_campaigns": 26,
+        "gross_loss": -107905,
+        "loss_share_pct": 25.9
+      },
+      "UK": {
+        "roas": 6.14,
+        "unprofitable_campaigns": 23,
+        "gross_loss": -77277,
+        "loss_share_pct": 18.5
+      },
+      "USA": {
+        "roas": 5.81,
+        "unprofitable_campaigns": 17,
+        "gross_loss": -60813,
+        "loss_share_pct": 14.6
+      },
+      "_worst": {
+        "country": "Canada",
+        "campaigns": 26,
+        "gross_loss": -107905
+      },
+      "_root_cause": "Loss is geo-concentrated: Canada loses -$107,905 across 26 campaigns (25.9% of loss) at 6.26x ROAS, while USA is lowest-ROAS at 5.81x and UAE best at 6.96x."
+    },
+    "diminishing_returns": {
+      "quintiles": [
+        {
+          "quintile": "Q1",
+          "campaigns": 360,
+          "spend": 318749,
+          "revenue": 2854973,
+          "blend_roas": 8.96
+        },
+        {
+          "quintile": "Q2",
+          "campaigns": 360,
+          "spend": 868908,
+          "revenue": 6597968,
+          "blend_roas": 7.59
+        },
+        {
+          "quintile": "Q3",
+          "campaigns": 360,
+          "spend": 1580066,
+          "revenue": 10876898,
+          "blend_roas": 6.88
+        },
+        {
+          "quintile": "Q4",
+          "campaigns": 360,
+          "spend": 2690662,
+          "revenue": 13183750,
+          "blend_roas": 4.9
+        },
+        {
+          "quintile": "Q5",
+          "campaigns": 360,
+          "spend": 5650362,
+          "revenue": 20669739,
+          "blend_roas": 3.66
+        }
+      ],
+      "q1_blend_roas": 8.96,
+      "q5_blend_roas": 3.66,
+      "decline_pct": 59,
+      "q5_spend": 5650362,
+      "q5_revenue": 20669739,
+      "revenue_at_risk": 29957504,
+      "_root_cause": "Blend ROAS decays monotonically 8.96x (Q1) -> 3.66x (Q5), a 59% decline; the Q5 budget alone gives up $29,957,504 versus Q1 efficiency, so over-scaling single campaigns - not channel choice - is what destroys marginal return."
+    },
+    "top_10_worst": [
+      {
+        "rank": 1,
+        "date": "2024-11-29",
+        "platform": "Google Ads",
+        "campaign_type": "Search",
+        "industry": "Healthcare",
+        "country": "UK",
+        "ad_spend": 38184.01,
+        "revenue": 7355.91,
+        "gross_loss": -30828.1,
+        "roas": 0.19,
+        "cpa": 312.98,
+        "projected_revenue_on_tiktok_search": 401695,
+        "uplift_if_reallocated": 394339
+      },
+      {
+        "rank": 2,
+        "date": "2024-12-30",
+        "platform": "Google Ads",
+        "campaign_type": "Shopping",
+        "industry": "Healthcare",
+        "country": "Canada",
+        "ad_spend": 27943.91,
+        "revenue": 4146.07,
+        "gross_loss": -23797.84,
+        "roas": 0.15,
+        "cpa": 285.14,
+        "projected_revenue_on_tiktok_search": 293969,
+        "uplift_if_reallocated": 289823
+      },
+      {
+        "rank": 3,
+        "date": "2024-07-21",
+        "platform": "Google Ads",
+        "campaign_type": "Video",
+        "industry": "SaaS",
+        "country": "Canada",
+        "ad_spend": 31017.48,
+        "revenue": 10260.33,
+        "gross_loss": -20757.15,
+        "roas": 0.33,
+        "cpa": 96.63,
+        "projected_revenue_on_tiktok_search": 326303,
+        "uplift_if_reallocated": 316043
+      },
+      {
+        "rank": 4,
+        "date": "2024-11-17",
+        "platform": "Google Ads",
+        "campaign_type": "Search",
+        "industry": "EdTech",
+        "country": "UK",
+        "ad_spend": 18333.76,
+        "revenue": 2427.15,
+        "gross_loss": -15906.61,
+        "roas": 0.13,
+        "cpa": 238.1,
+        "projected_revenue_on_tiktok_search": 192871,
+        "uplift_if_reallocated": 190444
+      },
+      {
+        "rank": 5,
+        "date": "2024-05-05",
+        "platform": "Google Ads",
+        "campaign_type": "Video",
+        "industry": "SaaS",
+        "country": "USA",
+        "ad_spend": 20673.59,
+        "revenue": 5416.71,
+        "gross_loss": -15256.88,
+        "roas": 0.26,
+        "cpa": 131.68,
+        "projected_revenue_on_tiktok_search": 217486,
+        "uplift_if_reallocated": 212069
+      },
+      {
+        "rank": 6,
+        "date": "2024-10-28",
+        "platform": "Google Ads",
+        "campaign_type": "Shopping",
+        "industry": "E-commerce",
+        "country": "Germany",
+        "ad_spend": 17778.42,
+        "revenue": 5144.22,
+        "gross_loss": -12634.2,
+        "roas": 0.29,
+        "cpa": 115.44,
+        "projected_revenue_on_tiktok_search": 187028,
+        "uplift_if_reallocated": 181884
+      },
+      {
+        "rank": 7,
+        "date": "2024-09-07",
+        "platform": "Google Ads",
+        "campaign_type": "Shopping",
+        "industry": "EdTech",
+        "country": "USA",
+        "ad_spend": 15775.77,
+        "revenue": 4547.95,
+        "gross_loss": -11227.82,
+        "roas": 0.29,
+        "cpa": 160.98,
+        "projected_revenue_on_tiktok_search": 165961,
+        "uplift_if_reallocated": 161413
+      },
+      {
+        "rank": 8,
+        "date": "2024-06-18",
+        "platform": "Google Ads",
+        "campaign_type": "Search",
+        "industry": "Healthcare",
+        "country": "UAE",
+        "ad_spend": 13480.04,
+        "revenue": 2434.91,
+        "gross_loss": -11045.13,
+        "roas": 0.18,
+        "cpa": 184.66,
+        "projected_revenue_on_tiktok_search": 141810,
+        "uplift_if_reallocated": 139375
+      },
+      {
+        "rank": 9,
+        "date": "2024-02-29",
+        "platform": "Google Ads",
+        "campaign_type": "Shopping",
+        "industry": "Fintech",
+        "country": "Germany",
+        "ad_spend": 20309.52,
+        "revenue": 10777.69,
+        "gross_loss": -9531.83,
+        "roas": 0.53,
+        "cpa": 105.23,
+        "projected_revenue_on_tiktok_search": 213656,
+        "uplift_if_reallocated": 202878
+      },
+      {
+        "rank": 10,
+        "date": "2024-05-25",
+        "platform": "Google Ads",
+        "campaign_type": "Display",
+        "industry": "Fintech",
+        "country": "Germany",
+        "ad_spend": 17741.27,
+        "revenue": 8852.61,
+        "gross_loss": -8888.66,
+        "roas": 0.5,
+        "cpa": 213.75,
+        "projected_revenue_on_tiktok_search": 186638,
+        "uplift_if_reallocated": 177785
+      }
+    ],
+    "projected_reallocation_benefit": {
+      "top10_reallocation": {
+        "campaigns": 10,
+        "spend_frozen": 221237.77,
+        "loss_recovered": 159874,
+        "projected_revenue_on_tiktok_search": 2327417,
+        "uplift": 2266053,
+        "basis": "top-10 spend re-priced at TikTok Search 10.52x (platform x campaign-type matrix best cell)"
+      },
+      "pause_unprofitable": {
+        "campaigns": 136,
+        "spend_locked_up": 1224845,
+        "loss_recovered": 416602,
+        "blended_roas_profitable_only": 5.4,
+        "monthly_saving": 34716,
+        "basis": "removing the 136 unprofitable campaigns lifts blend ROAS from 4.88x to 5.4x"
+      },
+      "shift_20pp_google_display_to_tiktok_search": {
+        "reallocated_spend": 2221750,
+        "new_blended_roas": 6.25,
+        "projected_revenue_lift": 15196769,
+        "revenue_lift_pct": 28.0,
+        "basis": "20pp of $11,108,749 spend ($2,221,750) repriced from Google Ads Display (3.68x mean cell ROAS) to TikTok Ads Search (10.52x mean cell ROAS); blended ROAS uses total revenue / total spend"
+      },
+      "shopping_search_to_video": {
+        "shopping_spend": 2799548,
+        "roas_from": 5.98,
+        "roas_to": 6.8,
+        "projected_revenue_lift": 2100000,
+        "revenue_lift_pct": 3.9,
+        "basis": "Shopping spend $2,799,548 repriced from 5.98x to 6.8x (Video band 6.34x / portfolio 6.8x target)"
+      }
+    },
+    "success_metrics": [
+      "Blended ROAS >= 5.5x by Q3",
+      "Unprofitable campaigns <= 5% by Q4",
+      "Healthcare ROAS >= 7.5x by Q2",
+      "Canada + UK gross loss cut 50% by Q3",
+      "Shopping ROAS >= 6.8x by Q4"
+    ]
+  },
+  "insights": [
+    "Budget-efficiency inversion is the primary cause: Google Ads absorbs 57.2% of spend at 4.11x ROAS / $64.06 CPA, while TikTok Ads returns 9.54x / $29.2 on 23.9% - a 5.43-point gap in mean ROAS per campaign (2.32x ratio). Blended ROAS is weighted, so do not mix the two bases.",
+    "Losses are concentrated, not diffuse: 136 campaigns (7.6%) lose -$416,602, 84.5% of it on Google Ads, concentrated in Healthcare (-$128,268) and Canada (-$107,905).",
+    "Over-scaling compounds the leak: blend ROAS decays 8.96x -> 3.66x across spend quintiles (59%), putting $29,957,504 of revenue at risk in the top quintile alone."
+  ],
+  "key_findings": [
+    "Root cause #1 - allocation, not channel quality: moving 20pp of spend ($2,221,750) from Google Ads Display into TikTok Ads Search lifts blended ROAS toward 6.25x and projects +$15,196,769 revenue (+28.0%).",
+    "Root cause #2 - no loss circuit-breaker: pausing the 136 unprofitable campaigns stops ~$35,000/month of bleed, removes -$416,602 of gross loss and lifts blend ROAS from 4.88x to 5.40x.",
+    "Root cause #3 - unbounded spend per campaign: the quintile decay (8.96x -> 3.66x, 59%) means per-campaign spend caps plus Healthcare/Canada-specific restructuring are worth more than any new budget request."
+  ],
+  "source": "nudratabbas/global-ads-performance-google-meta-tiktok (Kaggle, CC0)"
+}

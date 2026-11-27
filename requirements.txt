@@ -1,0 +1,10 @@
+# Python dependencies used across the portfolio notebooks and scripts
+pandas>=2.0
+numpy>=1.24
+matplotlib>=3.7
+seaborn>=0.12
+openpyxl>=3.1
+reportlab>=4.0
+pillow>=10.0
+kaggle>=1.6
+jupyter>=1.0
